@@ -1,0 +1,107 @@
+.calc-button {
+  border: none;
+  border-radius: 10px;
+  font-size: 1.5rem;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 16px 12px;
+  min-height: 60px;
+  transition: all 0.2s ease;
+  font-family: inherit;
+  position: relative;
+  overflow: hidden;
+}
+
+.calc-button:active {
+  transform: scale(0.95);
+}
+
+/* Number buttons */
+.calc-button--number {
+  background: #333333;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.calc-button--number:hover {
+  background: #404040;
+  box-shadow: inset 0 0 10px rgba(255, 255, 255, 0.05);
+}
+
+.calc-button--number:active {
+  background: #2a2a2a;
+}
+
+/* Operation buttons */
+.calc-button--operation {
+  background: #ff9500;
+  color: #ffffff;
+  border: none;
+  font-weight: 600;
+}
+
+.calc-button--operation:hover {
+  background: #ff8700;
+  box-shadow: 0 4px 12px rgba(255, 149, 0, 0.3);
+}
+
+.calc-button--operation:active {
+  background: #ff7f00;
+}
+
+/* Equals button */
+.calc-button--equals {
+  background: #4CAF50;
+  color: #ffffff;
+  border: none;
+  font-weight: 600;
+}
+
+.calc-button--equals:hover {
+  background: #45a049;
+  box-shadow: 0 4px 12px rgba(76, 175, 80, 0.3);
+}
+
+.calc-button--equals:active {
+  background: #3d8b40;
+}
+
+/* Clear/Backspace buttons */
+.calc-button--clear {
+  background: #333333;
+  color: #ff6b6b;
+  border: 1px solid rgba(255, 107, 107, 0.2);
+  font-weight: 600;
+}
+
+.calc-button--clear:hover {
+  background: #404040;
+  border-color: rgba(255, 107, 107, 0.4);
+  box-shadow: inset 0 0 10px rgba(255, 107, 107, 0.1);
+}
+
+.calc-button--clear:active {
+  background: #2a2a2a;
+}
+
+/* Disabled state */
+.calc-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+@media (max-width: 480px) {
+  .calc-button {
+    min-height: 50px;
+    font-size: 1.25rem;
+    padding: 12px 8px;
+  }
+}
+
+@media (max-width: 360px) {
+  .calc-button {
+    min-height: 44px;
+    font-size: 1.1rem;
+    padding: 10px 6px;
+  }
+}
